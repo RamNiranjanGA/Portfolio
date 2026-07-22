@@ -3,6 +3,7 @@ import Footer from './components/Footer';
 import HeroSection from './sections/HeroSection';
 import AboutSection from './sections/AboutSection';
 import SkillsSection from './sections/SkillsSection';
+import ExperienceSection from './sections/ExperienceSection';
 import ProjectsSection from './sections/ProjectsSection';
 import EducationSection from './sections/EducationSection';
 import LearningSection from './sections/LearningSection';
@@ -16,6 +17,7 @@ function App() {
         <HeroSection />
         <AboutSection />
         <SkillsSection />
+        <ExperienceSection />
         <ProjectsSection />
         <EducationSection />
         <LearningSection />

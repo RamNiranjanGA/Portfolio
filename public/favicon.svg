@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- Briefcase body -->
+  <rect x="10" y="24" width="44" height="28" rx="4" fill="white" opacity="0.95"/>
+  <!-- Briefcase handle -->
+  <path d="M24 24V18a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v6" stroke="white" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- Briefcase center clasp -->
+  <rect x="28" y="34" width="8" height="8" rx="2" fill="#6366f1"/>
+</svg>

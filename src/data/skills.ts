@@ -5,23 +5,19 @@ export interface SkillCategory {
 
 export const skills: SkillCategory[] = [
     {
-        category: "Frontend",
-        skills: ["HTML", "CSS", "JavaScript", "React"],
+        category: "Programming Languages",
+        skills: ["C", "Java", "Python"],
     },
     {
-        category: "Backend",
-        skills: ["Node.js", "Express"],
+        category: "Frontend Development",
+        skills: ["HTML/CSS", "React", "TypeScript", "React JavaScript", "TailWind", "BootStrap"],
     },
     {
-        category: "Programming",
-        skills: ["Java", "Python", "C"],
+        category: "Backend Development",
+        skills: ["Node.js", "Express.js", "MongoDB", "Supabase"],
     },
     {
-        category: "Database",
-        skills: ["SQL"],
-    },
-    {
-        category: "Tools",
-        skills: ["Git", "GitHub", "VS Code"],
+        category: "Tools & IDES",
+        skills: ["WindSurf", "VS Code", "Antigravity IDE", "Cursor", "Figma", "Claude"],
     },
 ];

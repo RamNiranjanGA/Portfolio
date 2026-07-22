@@ -13,12 +13,12 @@ export default function Button({
   href,
   className = '' 
 }: ButtonProps) {
-  const baseStyles = 'px-4 sm:px-6 py-2.5 sm:py-3 rounded-lg font-semibold transition-all duration-300 inline-block text-center transform hover:scale-105';
+  const baseStyles = 'px-6 sm:px-8 py-3 rounded-lg font-semibold tracking-wide transition-all duration-300 inline-block text-center transform hover:scale-105 whitespace-nowrap';
   
   const variantStyles = {
-    primary: 'bg-gradient-to-r from-blue-600 to-blue-700 text-white hover:from-blue-700 hover:to-blue-800 shadow-md hover:shadow-xl',
-    secondary: 'bg-gradient-to-r from-gray-700 to-gray-800 text-white hover:from-gray-800 hover:to-gray-900 shadow-md hover:shadow-xl',
-    outline: 'border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white hover:shadow-lg',
+    primary: 'bg-gradient-to-r from-indigo-500 to-fuchsia-600 text-white shadow-md shadow-indigo-500/20 hover:shadow-lg hover:shadow-indigo-500/30',
+    secondary: 'bg-slate-900 border border-white/10 text-slate-300 hover:bg-slate-800 hover:text-white',
+    outline: 'border-2 border-indigo-500 text-indigo-400 hover:bg-indigo-500 hover:text-white hover:shadow-lg',
   };
 
   const combinedClassName = `${baseStyles} ${variantStyles[variant]} ${className}`;

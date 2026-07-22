@@ -10,7 +10,7 @@ export default function ExternalLink({ href, children, className = '' }: Externa
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className={`text-blue-600 hover:text-blue-800 underline transition-colors ${className}`}
+      className={`text-indigo-400 hover:text-indigo-300 transition-all hover:underline ${className}`}
     >
       {children}
     </a>
